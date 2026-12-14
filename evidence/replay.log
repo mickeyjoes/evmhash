@@ -1,0 +1,46 @@
+forge Version: 1.7.1
+Commit SHA: 4072e48705af9d93e3c0f6e29e93b5e9a40caed8
+Build Timestamp: 2026-05-08T07:50:55.527285345Z (1778226655)
+Build Profile: dist
+v24.24.0
+OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)
+Python 3.12.16
+  { 2.16.840.1.101.3.4.3.20, id-slh-dsa-sha2-128s, SLH-DSA-SHA2-128s } @ default
+python3 runner/generate_corpus.py --check
+Verified Python and OpenSSL verdicts and checked 4 corpus files
+python3 -m unittest discover -s runner
+..........
+----------------------------------------------------------------------
+Ran 10 tests in 0.491s
+
+OK
+forge fmt --check
+mkdir -p out/bench-logs
+forge test --offline --use <replay>/tools/solc -vv > out/bench-logs/prague.log || { cat out/bench-logs/prague.log; exit 1; }
+2026-12-14T17:42:41.041176Z  WARN evm::traces: failed to read cache file path="~/.foundry/cache/signatures" err=Read { source: Os { code: 2, kind: NotFound, message: "No such file or directory" }, path: "~/.foundry/cache/signatures" }
+tail -n 1 out/bench-logs/prague.log
+Ran 5 test suites in 417.48ms (612.05ms CPU time): 19 tests passed, 0 failed, 0 skipped (19 total tests)
+FOUNDRY_CONFIG="<replay>/foundry.osaka.toml" forge test --offline --use <replay>/tools/solc -vv > out/bench-logs/osaka.log || { cat out/bench-logs/osaka.log; exit 1; }
+2026-12-14T17:42:55.169983Z  WARN evm::traces: failed to read cache file path="~/.foundry/cache/signatures" err=Read { source: Os { code: 2, kind: NotFound, message: "No such file or directory" }, path: "~/.foundry/cache/signatures" }
+tail -n 1 out/bench-logs/osaka.log
+Ran 5 test suites in 442.95ms (659.03ms CPU time): 19 tests passed, 0 failed, 0 skipped (19 total tests)
+python3 runner/run_matrix.py --prague-log out/bench-logs/prague.log --osaka-log out/bench-logs/osaka.log
+106 vectors, 954 comparisons, 0 unexplained disagreements
+python3 runner/measure.py --prague-log out/bench-logs/prague.log --osaka-log out/bench-logs/osaka.log
+Wrote 954 gas rows
+Upstream reports match byte for byte.
+E0Wide 13962 bytes
+E0Compact 3905 bytes
+GlauxSlhVerifier 0.8.28+commit.7893614a.Emscripten.clang prague 10000 viaIR false 2058 bytes
+FastAdapter 0.8.38+commit.1835d247.Emscripten.clang osaka 200 viaIR false 14771 bytes
+BenchAccount 0.8.28+commit.7893614a.Emscripten.clang prague 10000 viaIR false 1447 bytes
+Synthetic set 885a1503c2466c014ca29c23ed2d5788f1f2d945f8a186c762a5e59a8a7a0f66
+2026-12-14T17:43:23.844802Z  WARN evm::traces: failed to read cache file path="~/.foundry/cache/signatures" err=Read { source: Os { code: 2, kind: NotFound, message: "No such file or directory" }, path: "~/.foundry/cache/signatures" }
+Ran 2 test suites in 1.31s (1.31s CPU time): 7 tests passed, 0 failed, 0 skipped (7 total tests)
+2026-12-14T17:43:31.140666Z  WARN evm::traces: failed to read cache file path="~/.foundry/cache/signatures" err=Read { source: Os { code: 2, kind: NotFound, message: "No such file or directory" }, path: "~/.foundry/cache/signatures" }
+Ran 2 test suites in 1.39s (1.39s CPU time): 7 tests passed, 0 failed, 0 skipped (7 total tests)
+{'id': 'openssl-message-32', 'group': 'pure-empty', 'valid': True, 'ctx': 0, 'msg': 32, 'bytes': 8196, 'tokens': 31899, 'sha_calls': 2115, 'W': 1860, 'C_by_layer': '220 218 253 213 282 220 280', 'W_by_layer': '240 240 270 240 315 240 315', 'sha_cost': 229896, 'warm_cost': 211500, 'glaux': 826860, 'fast': 677565, 'wide': 556335, 'compact': 560745, 'wide_other': 114939, 'wide_saved': 270525, 'wide_saved_vs_fast': 121230, 'floor': 339990, 'wide_tx': 704931, 'compact_tx': 709341, 'glaux_tx': 975456, 'fast_tx': 826161}
+all140 27 86 27 {'glaux': {'n': 113, 'min': 758525, 'mean': 827539.2831858407, 'median': 828782, 'p95': 865798, 'p99': 880420, 'max': 885463}, 'fast': {'n': 113, 'min': 623773, 'mean': 677667.6460176992, 'median': 678671, 'p95': 707762, 'p99': 718936, 'max': 722917}, 'wide': {'n': 113, 'min': 505530, 'mean': 556774.3628318585, 'median': 557267, 'p95': 585393, 'p99': 596250, 'max': 599898}, 'compact': {'n': 113, 'min': 509940, 'mean': 561184.3628318585, 'median': 561677, 'p95': 589803, 'p99': 600660, 'max': 604308}, 'W': {'n': 113, 'min': 1650, 'mean': 1858.5398230088495, 'median': 1860, 'p95': 1980, 'p99': 2025, 'max': 2040}, 'wide_tx': {'n': 113, 'min': 654650, 'mean': 728168.2743362832, 'median': 716479, 'p95': 833335, 'p99': 847156, 'max': 849512}, 'glaux_tx': {'n': 113, 'min': 907645, 'mean': 998933.1946902655, 'median': 990255, 'p95': 1109366, 'p99': 1122435, 'max': 1127176}, 'saving_vs_glaux': 0.3271928304256422, 'saving_vs_fast': 0.17839612662087057}
+fresh 128 0 0 {'glaux': {'n': 128, 'min': 753685, 'mean': 828052.65625, 'median': 826885.0, 'p95': 865830, 'p99': 885420, 'max': 895100}, 'fast': {'n': 128, 'min': 619792, 'mean': 678187.5625, 'median': 677312.0, 'p95': 707887, 'p99': 723784, 'max': 731019}, 'wide': {'n': 128, 'min': 501885, 'mean': 557242.5, 'median': 556335.0, 'p95': 585375, 'p99': 599895, 'max': 607155}, 'compact': {'n': 128, 'min': 506295, 'mean': 561652.5, 'median': 560745.0, 'p95': 589785, 'p99': 604305, 'max': 611565}, 'W': {'n': 128, 'min': 1635, 'mean': 1863.75, 'median': 1860.0, 'p95': 1980, 'p99': 2040, 'max': 2070}, 'wide_tx': {'n': 128, 'min': 650385, 'mean': 705856.78125, 'median': 705027.0, 'p95': 733971, 'p99': 748647, 'max': 755739}, 'glaux_tx': {'n': 128, 'min': 902185, 'mean': 976666.9375, 'median': 975562.0, 'p95': 1014428, 'p99': 1034172, 'max': 1043684}, 'saving_vs_glaux': 0.32704460785913936, 'saving_vs_fast': 0.1783357129909029}
+Matched ABI probes 29 failure cases 16 synthetic schedules {'E0Wide/byte0': {'W': 3570, 'calls': 3825, 'gas': 970155}, 'E0Compact/byte0': {'W': 3570, 'calls': 3825, 'gas': 974565}, 'E0Wide/byte255': {'W': 315, 'calls': 570, 'gas': 182445}, 'E0Compact/byte255': {'W': 315, 'calls': 570, 'gas': 186855}} real tail {'W': 2130, 'N': 2385, 'distinct_inputs': 2385, 'frame': 621675, 'sha_plus_warm': 497556}
+PASS. Candidate bytecode, datasets, cost model, traces, account and all verdicts match.

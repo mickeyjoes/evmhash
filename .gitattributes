@@ -1,0 +1,4 @@
+# Keep the release manifest valid on checkouts with automatic CRLF conversion.
+* -text
+*.zip binary
+*.bin binary

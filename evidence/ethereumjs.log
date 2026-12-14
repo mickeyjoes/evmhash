@@ -1,0 +1,6 @@
+PASS | prague | 4 builds x (main fixture, early false, selected positive) | SHA bytes, frames and full transaction gas
+PASS | osaka | 4 builds x (main fixture, early false, selected positive) | SHA bytes, frames and full transaction gas
+PASS | 14 ACVP sigGen Compact and 10 boundary cases per E0 build | independent SHA transcripts
+PASS | empty | EIP-712, ABI, AA26, preOpGas, completed bundles and independently re-signed cap controls
+PASS | rotation | EIP-712, ABI, AA26, preOpGas, completed bundles and independently re-signed cap controls
+PASS | capped operation signatures both accepted with sufficient standalone gas

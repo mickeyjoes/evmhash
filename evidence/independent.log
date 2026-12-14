@@ -1,0 +1,3 @@
+PASS | 954 original results, 269 Pure verdicts, 2152 four-build frame records, 14 Pure sigVer matches
+PASS | 14 Pure sigGen checks, five new positive/negative pairs, four operation signatures
+PASS | bytecode counts, exact multiplicities, gas equations, ABI hashes and transaction accounting

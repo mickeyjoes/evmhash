@@ -1,0 +1,36 @@
+{
+  "title": "EVMHASH for Pure SLH-DSA-SHA2-128s verification on the EVM",
+  "creators": [
+    {
+      "name": "Joe, Mickey"
+    }
+  ],
+  "description": "Mickey Joe’s unaudited research prototype compares a shared WOTS+ routine with three other verifier builds on matched Prague and Osaka inputs. E0Compact uses 560,745 verifier gas in 3,905 runtime bytes on the Glaux openssl-message-32 fixture, a 32.18% reduction from 826,860. Across 128 deterministic messages the reduction in mean verifier gas is 32.17%. The release includes a deterministic bytecode generator, an independent Python reference, SHA-256 transcript comparisons, gas equations and synthetic wallet experiments. The analysis separates verifier frames, transaction charges and ERC-7562 constraints. Finite measurements provide no production assurance.",
+  "upload_type": "software",
+  "publication_date": "2026-12-14",
+  "version": "0.1.0",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "SLH-DSA",
+    "FIPS 205",
+    "Ethereum",
+    "EVM",
+    "WOTS+",
+    "post-quantum cryptography",
+    "gas measurement"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mickeyjoes/evmhash",
+      "relation": "isVersionOf",
+      "scheme": "url",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/mickeyjoes/evmhash/releases/tag/v0.1.0",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

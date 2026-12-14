@@ -1,0 +1,58 @@
+[
+  {
+    "fork": "prague",
+    "id": "op-empty-cap",
+    "name": "E0Compact",
+    "valid": true,
+    "frame": 564375,
+    "bytes": 8196,
+    "tokens": 31911,
+    "intrinsic": 148644,
+    "floor": 340110,
+    "total": 713019,
+    "matched_SHA_inputs": 2130,
+    "shaGas": 231516
+  },
+  {
+    "fork": "prague",
+    "id": "op-empty-cap",
+    "name": "E0Wide",
+    "valid": true,
+    "frame": 559965,
+    "bytes": 8196,
+    "tokens": 31911,
+    "intrinsic": 148644,
+    "floor": 340110,
+    "total": 708609,
+    "matched_SHA_inputs": 2130,
+    "shaGas": 231516
+  },
+  {
+    "fork": "prague",
+    "id": "op-rotation-cap",
+    "name": "E0Compact",
+    "valid": true,
+    "frame": 589785,
+    "bytes": 8196,
+    "tokens": 31929,
+    "intrinsic": 148716,
+    "floor": 340290,
+    "total": 738501,
+    "matched_SHA_inputs": 2235,
+    "shaGas": 242856
+  },
+  {
+    "fork": "prague",
+    "id": "op-rotation-cap",
+    "name": "E0Wide",
+    "valid": true,
+    "frame": 585375,
+    "bytes": 8196,
+    "tokens": 31929,
+    "intrinsic": 148716,
+    "floor": 340290,
+    "total": 734091,
+    "matched_SHA_inputs": 2235,
+    "shaGas": 242856
+  }
+]

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: Please cite this version when using EVMHASH or its measurements.
+type: software
+title: EVMHASH for Pure SLH-DSA-SHA2-128s verification on the EVM
+authors:
+- family-names: Joe
+  given-names: Mickey
+version: 0.1.0
+date-released: '2026-12-14'
+license: MIT
+repository-code: https://github.com/mickeyjoes/evmhash
+url: https://github.com/mickeyjoes/evmhash/releases/tag/v0.1.0
+abstract: Mickey Joe’s unaudited research prototype compares a shared WOTS+ routine with three
+  other verifier builds on matched Prague and Osaka inputs. E0Compact uses 560,745 verifier
+  gas in 3,905 runtime bytes on the Glaux openssl-message-32 fixture, a 32.18% reduction from
+  826,860. Across 128 deterministic messages the reduction in mean verifier gas is 32.17%. The
+  release includes a deterministic bytecode generator, an independent Python reference, SHA-256
+  transcript comparisons, gas equations and synthetic wallet experiments. The analysis separates
+  verifier frames, transaction charges and ERC-7562 constraints. Finite measurements provide
+  no production assurance.
+keywords:
+- SLH-DSA
+- FIPS 205
+- Ethereum
+- EVM
+- WOTS+
+- post-quantum cryptography
+- gas measurement

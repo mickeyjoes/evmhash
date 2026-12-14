@@ -1,0 +1,222 @@
+{
+  "engine": "@ethereumjs/vm 10.1.3",
+  "sender": "synthetic, unsigned envelope with fixed local sender",
+  "operations": [
+    {
+      "id": "op-empty-large",
+      "name": "E0Wide",
+      "opHash": "0x4c64af001242c839cd65fa781e5c6b10262a25b9af493f50d8f54db333e7d90a",
+      "limit": 1500000,
+      "tuple": 8288,
+      "abi_encode": 8320,
+      "validateUserOp": 8388,
+      "handleOps": 8420,
+      "verifier_forwarded": 1468889,
+      "matched_SHA_inputs": 2130,
+      "shaGas": 231516,
+      "result": "UserOperationEvent success",
+      "gas_reads": [
+        [
+          14533,
+          3998034
+        ],
+        [
+          15170,
+          3393717
+        ],
+        [
+          15255,
+          3393606
+        ]
+      ],
+      "verifier": 559965,
+      "account": 568063,
+      "AA26": 604317,
+      "plus_4000": 608317,
+      "preOpGas_minus_PVG": 604428,
+      "frame": 621518,
+      "bytes": 8420,
+      "tokens": 31994,
+      "intrinsic": 148976,
+      "floor": 340940,
+      "total": 770494
+    },
+    {
+      "id": "op-empty-cap",
+      "name": "E0Wide",
+      "opHash": "0xc1627d63cec2d5f0663901073023c8a568278c4f4e5e34b17df2bc8390a160a2",
+      "limit": 499999,
+      "tuple": 8288,
+      "abi_encode": 8320,
+      "validateUserOp": 8388,
+      "handleOps": 8420,
+      "verifier_forwarded": 484513,
+      "matched_SHA_inputs": 1840,
+      "shaGas": 199700,
+      "result": "AA23 reverted",
+      "verifier": "out of gas"
+    },
+    {
+      "id": "op-empty-large",
+      "name": "E0Compact",
+      "opHash": "0x4c64af001242c839cd65fa781e5c6b10262a25b9af493f50d8f54db333e7d90a",
+      "limit": 1500000,
+      "tuple": 8288,
+      "abi_encode": 8320,
+      "validateUserOp": 8388,
+      "handleOps": 8420,
+      "verifier_forwarded": 1468889,
+      "matched_SHA_inputs": 2130,
+      "shaGas": 231516,
+      "result": "UserOperationEvent success",
+      "gas_reads": [
+        [
+          14533,
+          3998034
+        ],
+        [
+          15170,
+          3389307
+        ],
+        [
+          15255,
+          3389196
+        ]
+      ],
+      "verifier": 564375,
+      "account": 572473,
+      "AA26": 608727,
+      "plus_4000": 612727,
+      "preOpGas_minus_PVG": 608838,
+      "frame": 625928,
+      "bytes": 8420,
+      "tokens": 31994,
+      "intrinsic": 148976,
+      "floor": 340940,
+      "total": 774904
+    },
+    {
+      "id": "op-empty-cap",
+      "name": "E0Compact",
+      "opHash": "0xc1627d63cec2d5f0663901073023c8a568278c4f4e5e34b17df2bc8390a160a2",
+      "limit": 499999,
+      "tuple": 8288,
+      "abi_encode": 8320,
+      "validateUserOp": 8388,
+      "handleOps": 8420,
+      "verifier_forwarded": 484513,
+      "matched_SHA_inputs": 1825,
+      "shaGas": 198073,
+      "result": "AA23 reverted",
+      "verifier": "out of gas"
+    },
+    {
+      "id": "op-rotation-large",
+      "name": "E0Wide",
+      "opHash": "0x02f3c58719d939fa98c46e07c3309b8d924153819efb63026dcb326dbaa9d3bb",
+      "limit": 1500000,
+      "tuple": 8352,
+      "abi_encode": 8384,
+      "validateUserOp": 8452,
+      "handleOps": 8484,
+      "verifier_forwarded": 1468889,
+      "matched_SHA_inputs": 2130,
+      "shaGas": 231516,
+      "result": "UserOperationEvent success",
+      "gas_reads": [
+        [
+          14533,
+          3998034
+        ],
+        [
+          15170,
+          3393685
+        ],
+        [
+          15255,
+          3393574
+        ]
+      ],
+      "verifier": 559965,
+      "account": 568063,
+      "AA26": 604349,
+      "plus_4000": 608349,
+      "preOpGas_minus_PVG": 604460,
+      "frame": 647123,
+      "bytes": 8484,
+      "tokens": 32121,
+      "intrinsic": 149484,
+      "floor": 342210,
+      "total": 796607
+    },
+    {
+      "id": "op-rotation-cap",
+      "name": "E0Wide",
+      "opHash": "0x0ec1b64d899651bc3f39e6ccb962af2ab74c340af8990a9cf5f1755bff447568",
+      "limit": 499999,
+      "tuple": 8352,
+      "abi_encode": 8384,
+      "validateUserOp": 8452,
+      "handleOps": 8484,
+      "verifier_forwarded": 484513,
+      "matched_SHA_inputs": 1842,
+      "shaGas": 200004,
+      "result": "AA23 reverted",
+      "verifier": "out of gas"
+    },
+    {
+      "id": "op-rotation-large",
+      "name": "E0Compact",
+      "opHash": "0x02f3c58719d939fa98c46e07c3309b8d924153819efb63026dcb326dbaa9d3bb",
+      "limit": 1500000,
+      "tuple": 8352,
+      "abi_encode": 8384,
+      "validateUserOp": 8452,
+      "handleOps": 8484,
+      "verifier_forwarded": 1468889,
+      "matched_SHA_inputs": 2130,
+      "shaGas": 231516,
+      "result": "UserOperationEvent success",
+      "gas_reads": [
+        [
+          14533,
+          3998034
+        ],
+        [
+          15170,
+          3389275
+        ],
+        [
+          15255,
+          3389164
+        ]
+      ],
+      "verifier": 564375,
+      "account": 572473,
+      "AA26": 608759,
+      "plus_4000": 612759,
+      "preOpGas_minus_PVG": 608870,
+      "frame": 651533,
+      "bytes": 8484,
+      "tokens": 32121,
+      "intrinsic": 149484,
+      "floor": 342210,
+      "total": 801017
+    },
+    {
+      "id": "op-rotation-cap",
+      "name": "E0Compact",
+      "opHash": "0x0ec1b64d899651bc3f39e6ccb962af2ab74c340af8990a9cf5f1755bff447568",
+      "limit": 499999,
+      "tuple": 8352,
+      "abi_encode": 8384,
+      "validateUserOp": 8452,
+      "handleOps": 8484,
+      "verifier_forwarded": 484513,
+      "matched_SHA_inputs": 1828,
+      "shaGas": 198492,
+      "result": "AA23 reverted",
+      "verifier": "out of gas"
+    }
+  ]
+}

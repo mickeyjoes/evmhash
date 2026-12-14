@@ -1,0 +1,408 @@
+{
+  "setup": {
+    "EP_init_sha256": "143e73b797efcaecc4c7530007ce247e2984fc8a8a8342a065bceea648290dc4",
+    "EP_runtime_keccak": "2241297f4989ab487153c7a5e36fd67d464a378e511184813cbaf6832f880352",
+    "chain": 31337,
+    "entryPoint": "0x000000000000000000000000000000000000e011",
+    "sender": "0x000000000000000000000000000000000000e013",
+    "verifier": "0x000000000000000000000000000000000000e012",
+    "account_keccak": "1fb7a8c2403f411da615bbc755385993f1db8ed429c2e8c02c1700cc7381d971"
+  },
+  "PVG": 250000,
+  "EP_version": "@account-abstraction/contracts@0.8.0",
+  "aa_empty": {
+    "hash": "4c64af001242c839cd65fa781e5c6b10262a25b9af493f50d8f54db333e7d90a",
+    "tuple_bytes": 8288,
+    "abi_encode_op_bytes": 8320,
+    "callData_bytes": 0,
+    "serialization_plus_50000": {
+      "tuple": 177340,
+      "single": 177480,
+      "entire_handleOps": 177976
+    },
+    "E0Wide": {
+      "limit": 1500000,
+      "call_limit": 35000,
+      "total_less_validation": 166066,
+      "pvg_estimate_exec": 607928,
+      "gas_reads_pc_remaining": [
+        [
+          14533,
+          3998034
+        ],
+        [
+          15170,
+          3393717
+        ],
+        [
+          15255,
+          3393606
+        ]
+      ],
+      "AA26_usage": 604317,
+      "validation_preOpGas_minus_PVG": 604428,
+      "AA26_plus_slack": 608317,
+      "pre_plus_slack": 608428,
+      "EntryPoint_to_AA26_excluding_account": 36254,
+      "pre_excluding_account": 36365,
+      "verifier": 559965,
+      "wallet_excluding_verifier": 8098,
+      "wallet": 568063,
+      "validateUserOp_bytes": 8388,
+      "verifier_input_bytes": 8196,
+      "full_handleOps": {
+        "bytes": 8420,
+        "zeros": 562,
+        "tokens": 31994,
+        "gas_4T": 127976,
+        "frame": 621518,
+        "standard": 770494,
+        "floor": 340940,
+        "total": 770494
+      },
+      "success": true
+    },
+    "E0Compact": {
+      "limit": 1500000,
+      "call_limit": 35000,
+      "total_less_validation": 166066,
+      "pvg_estimate_exec": 612338,
+      "gas_reads_pc_remaining": [
+        [
+          14533,
+          3998034
+        ],
+        [
+          15170,
+          3389307
+        ],
+        [
+          15255,
+          3389196
+        ]
+      ],
+      "AA26_usage": 608727,
+      "validation_preOpGas_minus_PVG": 608838,
+      "AA26_plus_slack": 612727,
+      "pre_plus_slack": 612838,
+      "EntryPoint_to_AA26_excluding_account": 36254,
+      "pre_excluding_account": 36365,
+      "verifier": 564375,
+      "wallet_excluding_verifier": 8098,
+      "wallet": 572473,
+      "validateUserOp_bytes": 8388,
+      "verifier_input_bytes": 8196,
+      "full_handleOps": {
+        "bytes": 8420,
+        "zeros": 562,
+        "tokens": 31994,
+        "gas_4T": 127976,
+        "frame": 625928,
+        "standard": 774904,
+        "floor": 340940,
+        "total": 774904
+      },
+      "success": true
+    },
+    "GlauxSlhVerifier": {
+      "limit": 1500000,
+      "call_limit": 35000,
+      "total_less_validation": 166066,
+      "pvg_estimate_exec": 879688,
+      "gas_reads_pc_remaining": [
+        [
+          14533,
+          3998034
+        ],
+        [
+          15170,
+          3121957
+        ],
+        [
+          15255,
+          3121846
+        ]
+      ],
+      "AA26_usage": 876077,
+      "validation_preOpGas_minus_PVG": 876188,
+      "AA26_plus_slack": 880077,
+      "pre_plus_slack": 880188,
+      "EntryPoint_to_AA26_excluding_account": 36254,
+      "pre_excluding_account": 36365,
+      "verifier": 831725,
+      "wallet_excluding_verifier": 8098,
+      "wallet": 839823,
+      "validateUserOp_bytes": 8388,
+      "verifier_input_bytes": 8196,
+      "full_handleOps": {
+        "bytes": 8420,
+        "zeros": 562,
+        "tokens": 31994,
+        "gas_4T": 127976,
+        "frame": 893278,
+        "standard": 1042254,
+        "floor": 340940,
+        "total": 1042254
+      },
+      "success": true
+    },
+    "capped_E0Wide": {
+      "result": "AA23 reverted",
+      "limit": 499999,
+      "digest": "c1627d63cec2d5f0663901073023c8a568278c4f4e5e34b17df2bc8390a160a2",
+      "verifier_forwarded_gas": 484513,
+      "tuple_bytes": 8288,
+      "signed_hash_changed": true
+    }
+  },
+  "aa_rotation": {
+    "hash": "02f3c58719d939fa98c46e07c3309b8d924153819efb63026dcb326dbaa9d3bb",
+    "tuple_bytes": 8352,
+    "abi_encode_op_bytes": 8384,
+    "callData_bytes": 36,
+    "serialization_plus_50000": {
+      "tuple": 177848,
+      "single": 177988,
+      "entire_handleOps": 178484
+    },
+    "E0Wide": {
+      "limit": 1500000,
+      "call_limit": 35000,
+      "total_less_validation": 192147,
+      "pvg_estimate_exec": 607960,
+      "gas_reads_pc_remaining": [
+        [
+          14533,
+          3998034
+        ],
+        [
+          15170,
+          3393685
+        ],
+        [
+          15255,
+          3393574
+        ]
+      ],
+      "AA26_usage": 604349,
+      "validation_preOpGas_minus_PVG": 604460,
+      "AA26_plus_slack": 608349,
+      "pre_plus_slack": 608460,
+      "EntryPoint_to_AA26_excluding_account": 36286,
+      "pre_excluding_account": 36397,
+      "verifier": 559965,
+      "wallet_excluding_verifier": 8098,
+      "wallet": 568063,
+      "validateUserOp_bytes": 8452,
+      "verifier_input_bytes": 8196,
+      "full_handleOps": {
+        "bytes": 8484,
+        "zeros": 605,
+        "tokens": 32121,
+        "gas_4T": 128484,
+        "frame": 647123,
+        "standard": 796607,
+        "floor": 342210,
+        "total": 796607
+      },
+      "success": true
+    },
+    "E0Compact": {
+      "limit": 1500000,
+      "call_limit": 35000,
+      "total_less_validation": 192147,
+      "pvg_estimate_exec": 612370,
+      "gas_reads_pc_remaining": [
+        [
+          14533,
+          3998034
+        ],
+        [
+          15170,
+          3389275
+        ],
+        [
+          15255,
+          3389164
+        ]
+      ],
+      "AA26_usage": 608759,
+      "validation_preOpGas_minus_PVG": 608870,
+      "AA26_plus_slack": 612759,
+      "pre_plus_slack": 612870,
+      "EntryPoint_to_AA26_excluding_account": 36286,
+      "pre_excluding_account": 36397,
+      "verifier": 564375,
+      "wallet_excluding_verifier": 8098,
+      "wallet": 572473,
+      "validateUserOp_bytes": 8452,
+      "verifier_input_bytes": 8196,
+      "full_handleOps": {
+        "bytes": 8484,
+        "zeros": 605,
+        "tokens": 32121,
+        "gas_4T": 128484,
+        "frame": 651533,
+        "standard": 801017,
+        "floor": 342210,
+        "total": 801017
+      },
+      "success": true
+    },
+    "GlauxSlhVerifier": {
+      "limit": 1500000,
+      "call_limit": 35000,
+      "total_less_validation": 192147,
+      "pvg_estimate_exec": 879750,
+      "gas_reads_pc_remaining": [
+        [
+          14533,
+          3998034
+        ],
+        [
+          15170,
+          3121895
+        ],
+        [
+          15255,
+          3121784
+        ]
+      ],
+      "AA26_usage": 876139,
+      "validation_preOpGas_minus_PVG": 876250,
+      "AA26_plus_slack": 880139,
+      "pre_plus_slack": 880250,
+      "EntryPoint_to_AA26_excluding_account": 36286,
+      "pre_excluding_account": 36397,
+      "verifier": 831755,
+      "wallet_excluding_verifier": 8098,
+      "wallet": 839853,
+      "validateUserOp_bytes": 8452,
+      "verifier_input_bytes": 8196,
+      "full_handleOps": {
+        "bytes": 8484,
+        "zeros": 605,
+        "tokens": 32121,
+        "gas_4T": 128484,
+        "frame": 918913,
+        "standard": 1068397,
+        "floor": 342210,
+        "total": 1068397
+      },
+      "success": true
+    },
+    "capped_E0Wide": {
+      "result": "AA23 reverted",
+      "limit": 499999,
+      "digest": "0ec1b64d899651bc3f39e6ccb962af2ab74c340af8990a9cf5f1755bff447568",
+      "verifier_forwarded_gas": 484513,
+      "tuple_bytes": 8352,
+      "signed_hash_changed": true
+    }
+  },
+  "zero_call_limit_control_only": {
+    "limit": 1500000,
+    "call_limit": 0,
+    "total_less_validation": 165910,
+    "pvg_estimate_exec": 586278,
+    "gas_reads_pc_remaining": [
+      [
+        14533,
+        3998034
+      ],
+      [
+        15170,
+        3411867
+      ],
+      [
+        15255,
+        3411756
+      ]
+    ],
+    "AA26_usage": 586167,
+    "validation_preOpGas_minus_PVG": 586278,
+    "AA26_plus_slack": 590167,
+    "pre_plus_slack": 590278,
+    "EntryPoint_to_AA26_excluding_account": 36254,
+    "pre_excluding_account": 36365,
+    "verifier": 541815,
+    "wallet_excluding_verifier": 8098,
+    "wallet": 549913,
+    "validateUserOp_bytes": 8388,
+    "verifier_input_bytes": 8196,
+    "full_handleOps": {
+      "bytes": 8420,
+      "zeros": 575,
+      "tokens": 31955,
+      "gas_4T": 127820,
+      "frame": 603368,
+      "standard": 752188,
+      "floor": 340550,
+      "total": 752188
+    },
+    "success": true
+  },
+  "direct_rotation": {
+    "digest": "9f1fbe3598cf72740da800a90dd31e0d7121bb7ebdeece858eabe592072f59c1",
+    "GlauxSlhVerifier": {
+      "verifier": 851245,
+      "account_excluding_verifier": 33419,
+      "tx": {
+        "bytes": 8004,
+        "zeros": 142,
+        "tokens": 31590,
+        "gas_4T": 126360,
+        "frame": 884664,
+        "standard": 1032024,
+        "floor": 336900,
+        "total": 1032024
+      },
+      "replay_rejected": true
+    },
+    "E0Wide": {
+      "verifier": 574485,
+      "account_excluding_verifier": 33419,
+      "tx": {
+        "bytes": 8004,
+        "zeros": 142,
+        "tokens": 31590,
+        "gas_4T": 126360,
+        "frame": 607904,
+        "standard": 755264,
+        "floor": 336900,
+        "total": 755264
+      },
+      "replay_rejected": true
+    },
+    "E0Compact": {
+      "verifier": 578895,
+      "account_excluding_verifier": 33419,
+      "tx": {
+        "bytes": 8004,
+        "zeros": 142,
+        "tokens": 31590,
+        "gas_4T": 126360,
+        "frame": 612314,
+        "standard": 759674,
+        "floor": 336900,
+        "total": 759674
+      },
+      "replay_rejected": true
+    },
+    "FastAdapter": {
+      "verifier": 696128,
+      "account_excluding_verifier": 33419,
+      "tx": {
+        "bytes": 8004,
+        "zeros": 142,
+        "tokens": 31590,
+        "gas_4T": 126360,
+        "frame": 729547,
+        "standard": 876907,
+        "floor": 336900,
+        "total": 876907
+      },
+      "replay_rejected": true
+    }
+  }
+}

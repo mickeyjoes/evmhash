@@ -1,0 +1,164 @@
+{
+  "as_of": "2026-12-14",
+  "source": "GitHub read-only commit resolution and repository file blob IDs. URLs on branches are snapshots by blob ID. Entries without local paths are for attribution or comparison only.",
+  "commits": [
+    {
+      "repo_full_name": "glaux-eth/slh-dsa-verifier",
+      "ref": "v0.1.0",
+      "sha": "6e7f3041a4d3f3f4678922d6614a0fb994044b42",
+      "url": "https://github.com/glaux-eth/slh-dsa-verifier/commit/6e7f3041a4d3f3f4678922d6614a0fb994044b42"
+    },
+    {
+      "repo_full_name": "glaux-eth/fips205-evm-bench",
+      "ref": "2115efa1145e82d02e42d5eac705a3a857acb183",
+      "sha": "2115efa1145e82d02e42d5eac705a3a857acb183",
+      "url": "https://github.com/glaux-eth/fips205-evm-bench/commit/2115efa1145e82d02e42d5eac705a3a857acb183"
+    },
+    {
+      "repo_full_name": "gakonst/fastslhdsa",
+      "ref": "d0f1c3846f02935dab4540b4b61a2571e7b649de",
+      "sha": "d0f1c3846f02935dab4540b4b61a2571e7b649de",
+      "url": "https://github.com/gakonst/fastslhdsa/commit/d0f1c3846f02935dab4540b4b61a2571e7b649de"
+    }
+  ],
+  "objects": [
+    {
+      "url": "https://github.com/glaux-eth/slh-dsa-verifier/blob/v0.1.0/src/GlauxSlhVerifier.sol",
+      "git_blob": "d42933924ff52c3dc388eff705a2262c97c6c268",
+      "e0_path": "upstream/GlauxSlhVerifier.sol"
+    },
+    {
+      "url": "https://github.com/glaux-eth/slh-dsa-verifier/blob/6e7f3041a4d3f3f4678922d6614a0fb994044b42/src/GlauxSlhVerifier.sol",
+      "git_blob": "d42933924ff52c3dc388eff705a2262c97c6c268",
+      "e0_path": "upstream/GlauxSlhVerifier.sol"
+    },
+    {
+      "url": "https://github.com/glaux-eth/fips205-evm-bench/blob/2115efa1145e82d02e42d5eac705a3a857acb183/src/vendor/GlauxSlhVerifier.sol",
+      "git_blob": "d42933924ff52c3dc388eff705a2262c97c6c268",
+      "e0_path": "upstream/bench/src/vendor/GlauxSlhVerifier.sol"
+    },
+    {
+      "url": "https://github.com/glaux-eth/fips205-evm-bench/blob/2115efa1145e82d02e42d5eac705a3a857acb183/reports/reproduction.md",
+      "git_blob": "66a04b5dffba557782c23aa12d9c948350a7a0bc",
+      "e0_path": "evidence/baseline/reports/reproduction.md"
+    },
+    {
+      "url": "https://github.com/glaux-eth/fips205-evm-bench/blob/2115efa1145e82d02e42d5eac705a3a857acb183/reports/gas.csv",
+      "git_blob": "cbab5dab606c3f2d6ec99f9d53a34d81f63ebe5c",
+      "e0_path": "evidence/baseline/reports/gas.csv"
+    },
+    {
+      "url": "https://github.com/glaux-eth/fips205-evm-bench/blob/2115efa1145e82d02e42d5eac705a3a857acb183/reports/conformance.jsonl",
+      "git_blob": "f3e056e1279f637a7702c44cfc191881813ccbc3",
+      "e0_path": "evidence/baseline/reports/conformance.jsonl"
+    },
+    {
+      "url": "https://github.com/glaux-eth/fips205-evm-bench/blob/2115efa1145e82d02e42d5eac705a3a857acb183/corpus/SHA256SUMS",
+      "git_blob": "df69830671e10dae87a8949c355dfa38e889bec4",
+      "e0_path": "upstream/bench/corpus/SHA256SUMS"
+    },
+    {
+      "url": "https://github.com/glaux-eth/fips205-evm-bench/blob/993627d4548964c08596e33ce0ed64d3083e1d96/corpus/pure-context.jsonl",
+      "git_blob": "73fe8f999d68be53ea0793e0a3acba4bc7355dba",
+      "e0_path": "fixtures/pure-context-extended.jsonl"
+    },
+    {
+      "url": "https://github.com/siriusthemaster/pq-measure/blob/23769305ac8707866a084b3a59a48a2cf0d2224e/slh/corpus/context-negatives.json",
+      "git_blob": "ef0ea0c6b36bbef4a31092ef3eb51cd5be260eef",
+      "e0_path": null
+    },
+    {
+      "url": "https://github.com/gakonst/fastslhdsa/blob/d0f1c3846f02935dab4540b4b61a2571e7b649de/LICENSE-MIT",
+      "git_blob": "2d126a3f916842358723b7b17c44be9d1c29ecb1",
+      "e0_path": "upstream/fast/LICENSE-MIT"
+    },
+    {
+      "url": "https://github.com/gakonst/fastslhdsa/blob/d0f1c3846f02935dab4540b4b61a2571e7b649de/solidity/foundry.toml",
+      "git_blob": "68bafdf731738c2d2a3a7fddede0ac283075f295",
+      "e0_path": "upstream/fast/foundry.toml"
+    },
+    {
+      "url": "https://github.com/gakonst/fastslhdsa/blob/d0f1c3846f02935dab4540b4b61a2571e7b649de/solidity/src/PreHash.sol",
+      "git_blob": "85a4be9184ceea6aa67c2ef9ade7ef3143892bb4",
+      "e0_path": "upstream/fast/PreHash.sol"
+    },
+    {
+      "url": "https://github.com/gakonst/fastslhdsa/blob/d0f1c3846f02935dab4540b4b61a2571e7b649de/solidity/src/SLHDSACore.sol",
+      "git_blob": "d0e6dacb478ec9617dc86619789f3c6bb2d40063",
+      "e0_path": "upstream/fast/SLHDSACore.sol"
+    },
+    {
+      "url": "https://github.com/gakonst/fastslhdsa/blob/d0f1c3846f02935dab4540b4b61a2571e7b649de/solidity/src/SLHDSA_SHA2_128s.sol",
+      "git_blob": "749173fddf1755657b5a4931679ce28404d4ba41",
+      "e0_path": "upstream/fast/SLHDSA_SHA2_128s.sol"
+    },
+    {
+      "url": "https://github.com/eth-infinitism/account-abstraction/blob/v0.8.0/contracts/core/EntryPoint.sol",
+      "git_blob": "7c2ddce14fb7c3b6bbacce6a83aa7bfb6c6f4219",
+      "e0_path": "node_modules/@account-abstraction/contracts/core/EntryPoint.sol"
+    },
+    {
+      "url": "https://github.com/eth-infinitism/account-abstraction/blob/v0.8.0/contracts/interfaces/PackedUserOperation.sol",
+      "git_blob": "eb12fb75f9b4741e812fe3d9a281e2ca0962f4a5",
+      "e0_path": "node_modules/@account-abstraction/contracts/interfaces/PackedUserOperation.sol"
+    },
+    {
+      "url": "https://github.com/eth-infinitism/account-abstraction/blob/v0.8.0/contracts/core/UserOperationLib.sol",
+      "git_blob": "e6f50c6e5bc4555a59de7d6792822582a08c150a",
+      "e0_path": "node_modules/@account-abstraction/contracts/core/UserOperationLib.sol"
+    },
+    {
+      "url": "https://github.com/gakonst/fastslhdsa/blob/d0f1c3846f02935dab4540b4b61a2571e7b649de/solidity/README.md",
+      "git_blob": "3583e518101bd33f4f5e9e968c3aac05db8d1b0e",
+      "e0_path": null
+    },
+    {
+      "url": "https://github.com/glaux-eth/glaux/blob/bcd904437dead95dd55a63a6b68a37a24142cfaa/docs/pq-aa-matrix.md",
+      "git_blob": "3f70485f74a25438194cbb3b511d47d02f5d80c8",
+      "e0_path": null
+    },
+    {
+      "url": "https://github.com/ethereum/go-ethereum/blob/v1.16.7/params/protocol_params.go",
+      "git_blob": "e8b044f45016d851af2698e94c62937218c9d736",
+      "e0_path": null
+    },
+    {
+      "url": "https://github.com/ethereum/ERCs/blob/master/ERCS/erc-4337.md",
+      "git_blob": "14ff3ade7951a74dec54628a8f98474759b9be53",
+      "e0_path": null
+    },
+    {
+      "url": "https://github.com/ethereum/ERCs/blob/master/ERCS/erc-7562.md",
+      "git_blob": "42225af8726d79da8310f5d47f6b32391b453593",
+      "e0_path": null
+    },
+    {
+      "url": "https://github.com/quantova-inc/EIPs/blob/0267d6883292025764289703b2842cc7b0daff45/EIPS/eip-8538.md",
+      "git_blob": "5af26c1132a00624cd9830774ce1f402afee34b0",
+      "e0_path": null
+    },
+    {
+      "url": "https://github.com/glaux-eth/fips205-evm-bench/blob/2115efa1145e82d02e42d5eac705a3a857acb183/README.md",
+      "git_blob": "737c0116a327a88b19b57f3e6baf502fb5fcecbb",
+      "e0_path": null
+    },
+    {
+      "url": "https://github.com/monad-xyz/MIPs/blob/main/MIPs/MIP-24.md",
+      "git_blob": "04e6be969ea9333165a4a9227df6cfe0b02c4eff",
+      "e0_path": null
+    }
+  ],
+  "pq_measure": {
+    "fields": [
+      "pk",
+      "ctx",
+      "message",
+      "sig",
+      "expected"
+    ],
+    "equal_multisets": true,
+    "rows": 34,
+    "distinct": 31,
+    "positive": 4
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "abi": {
+    "value": {
+      "reverted": true,
+      "output": ""
+    },
+    "bad-selector": {
+      "reverted": true,
+      "output": ""
+    },
+    "trunc-0": {
+      "reverted": true,
+      "output": ""
+    },
+    "trunc-3": {
+      "reverted": true,
+      "output": ""
+    },
+    "trunc-4": {
+      "reverted": true,
+      "output": ""
+    },
+    "trunc-130": {
+      "reverted": true,
+      "output": ""
+    },
+    "trunc-131": {
+      "reverted": true,
+      "output": ""
+    },
+    "trunc-132": {
+      "reverted": true,
+      "output": ""
+    },
+    "trunc-8178": {
+      "reverted": true,
+      "output": ""
+    },
+    "trunc-8179": {
+      "reverted": true,
+      "output": ""
+    },
+    "unpad": {
+      "reverted": false,
+      "output": "0000000000000000000000000000000000000000000000000000000000000001"
+    },
+    "trailing": {
+      "reverted": false,
+      "output": "0000000000000000000000000000000000000000000000000000000000000001"
+    },
+    "large-0-offset-18446744073709551616": {
+      "reverted": true,
+      "output": ""
+    },
+    "large-0-offset-115792089237316195423570985008687907853269984665640564039457584007913129639935": {
+      "reverted": true,
+      "output": ""
+    },
+    "large-0-length-18446744073709551616": {
+      "reverted": true,
+      "output": ""
+    },
+    "large-0-length-115792089237316195423570985008687907853269984665640564039457584007913129639935": {
+      "reverted": true,
+      "output": ""
+    },
+    "large-1-offset-18446744073709551616": {
+      "reverted": true,
+      "output": ""
+    },
+    "large-1-offset-115792089237316195423570985008687907853269984665640564039457584007913129639935": {
+      "reverted": true,
+      "output": ""
+    },
+    "large-1-length-18446744073709551616": {
+      "reverted": true,
+      "output": ""
+    },
+    "large-1-length-115792089237316195423570985008687907853269984665640564039457584007913129639935": {
+      "reverted": true,
+      "output": ""
+    },
+    "large-2-offset-18446744073709551616": {
+      "reverted": true,
+      "output": ""
+    },
+    "large-2-offset-115792089237316195423570985008687907853269984665640564039457584007913129639935": {
+      "reverted": true,
+      "output": ""
+    },
+    "large-2-length-18446744073709551616": {
+      "reverted": true,
+      "output": ""
+    },
+    "large-2-length-115792089237316195423570985008687907853269984665640564039457584007913129639935": {
+      "reverted": true,
+      "output": ""
+    },
+    "large-3-offset-18446744073709551616": {
+      "reverted": true,
+      "output": ""
+    },
+    "large-3-offset-115792089237316195423570985008687907853269984665640564039457584007913129639935": {
+      "reverted": true,
+      "output": ""
+    },
+    "large-3-length-18446744073709551616": {
+      "reverted": true,
+      "output": ""
+    },
+    "large-3-length-115792089237316195423570985008687907853269984665640564039457584007913129639935": {
+      "reverted": true,
+      "output": ""
+    },
+    "repacked": {
+      "reverted": false,
+      "output": "0000000000000000000000000000000000000000000000000000000000000001"
+    }
+  },
+  "precompile_failure": {
+    "E0Wide/call1/len31": "revert",
+    "E0Compact/call1/len31": "revert",
+    "E0Wide/call2/len33": "revert",
+    "E0Compact/call2/len33": "revert",
+    "E0Wide/call3/len0": "revert",
+    "E0Compact/call3/len0": "revert",
+    "E0Wide/call185/len31": "revert",
+    "E0Compact/call185/len31": "revert",
+    "E0Wide/call186/len33": "revert",
+    "E0Compact/call186/len33": "revert",
+    "E0Wide/call500/len64": "revert",
+    "E0Compact/call500/len64": "revert",
+    "E0Wide/call2115/len31": "revert",
+    "E0Compact/call2115/len31": "revert",
+    "E0Wide/call500/len-1": "revert",
+    "E0Compact/call500/len-1": "revert"
+  },
+  "mock_schedule": {
+    "E0Wide/byte0": {
+      "W": 3570,
+      "calls": 3825,
+      "gas": 970155
+    },
+    "E0Compact/byte0": {
+      "W": 3570,
+      "calls": 3825,
+      "gas": 974565
+    },
+    "E0Wide/byte255": {
+      "W": 315,
+      "calls": 570,
+      "gas": 182445
+    },
+    "E0Compact/byte255": {
+      "W": 315,
+      "calls": 570,
+      "gas": 186855
+    }
+  },
+  "gas_boundary": {
+    "E0Wide": {
+      "succeeds": 556335,
+      "halts": 556334
+    },
+    "E0Compact": {
+      "succeeds": 560745,
+      "halts": 560744
+    }
+  },
+  "real_tail": {
+    "W": 2130,
+    "N": 2385,
+    "distinct_inputs": 2385,
+    "frame": 621675,
+    "sha_plus_warm": 497556
+  }
+}
