@@ -3,9 +3,10 @@ message: Please cite this version when using EVMHASH or its measurements.
 type: software
 title: EVMHASH for Pure SLH-DSA-SHA2-128s verification on the EVM
 authors:
-- family-names: Joe
-  given-names: Mickey
+- family-names: Johnnysson
+  given-names: Mickey Joe Nathan
 version: 0.1.0
+doi: 10.5281/zenodo.25216994
 date-released: '2026-12-14'
 license: MIT
 repository-code: https://github.com/mickeyjoes/evmhash

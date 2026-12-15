@@ -1,5 +1,7 @@
 # EVMHASH
 
+[![DOI 10.5281/zenodo.25216994](https://zenodo.org/badge/DOI/10.5281/zenodo.25216994.svg)](https://doi.org/10.5281/zenodo.25216994)
+
 **Pure SLH-DSA-SHA2-128s verification on the EVM**
 
 Mickey Joe · CryptoOps · [v0.1.0](https://github.com/mickeyjoes/evmhash/releases/tag/v0.1.0) · 14 December 2026
@@ -52,6 +54,10 @@ The original 954 benchmark comparisons include Python models and simulated trans
 Finite agreement cannot establish universal equivalence or production security. There is no audit, NIST certification or official Ethereum endorsement.
 
 ## Credit and citation
+
+[Zenodo archives EVMHASH v0.1.0](https://zenodo.org/records/25216994) as open-access research software. For this version and its measurements, cite [DOI 10.5281/zenodo.25216994](https://doi.org/10.5281/zenodo.25216994).
+
+The [research article](https://mickeyjoe.com/research/evmhash/) covers the design, reproducible benchmarks and limitations. Glaux [merged the optional comparison](https://github.com/glaux-eth/fips205-evm-bench/pull/7). Its CI skipped that comparison and did not independently reproduce the gas measurements.
 
 Samuele Martinalli’s Glaux verifier and benchmark supply the baseline. Georgios Konstantopoulos’s fastslhdsa supplies the second comparison. QEDK’s MIP-24 already gives the tweakable-hash bounds and 15-step spacing. See [sources and prior art](SOURCES.md) and the [revision ledger](inputs/source-ledger.json) for the complete comparisons and fixture credits.
 
